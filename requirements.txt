@@ -1,0 +1,6 @@
+# 运行依赖（tkinter 随 Windows 官方 Python 安装包自带，无需安装）
+pystray>=0.19
+Pillow>=9.0
+
+# 打包依赖（仅执行 build.py 时需要）
+pyinstaller>=6.0
